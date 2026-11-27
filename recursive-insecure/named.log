@@ -1,0 +1,152 @@
+26-Nov-2026 13:08:22.913 starting BIND 9.20.31 (Stable Release) <id:485b4d8>
+26-Nov-2026 13:08:22.913 running on Linux x86_64 7.3.5-arch1-1 #1 SMP PREEMPT_DYNAMIC Tue, 17 Nov 2026 22:28:33 +0000 (Arch Linux)
+26-Nov-2026 13:08:22.913 built with  '--prefix=/usr' '--sysconfdir=/etc' '--sbindir=/usr/bin' '--localstatedir=/var' '--disable-static' '--enable-fixed-rrset' '--enable-full-report' '--with-maxminddb' '--with-openssl' '--with-libidn2' '--with-json-c' '--with-libxml2' '--with-lmdb' 'CFLAGS=-march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/bind/src=/usr/src/debug/bind -flto=auto -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-O1 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now          -Wl,-z,pack-relative-relocs -flto=auto'
+26-Nov-2026 13:08:22.913 running as: named -c /home/mrcomputer/dnssec-lab/recursive-insecure/named.conf -g
+26-Nov-2026 13:08:22.913 compiled by GCC 16.2.1 20260810
+26-Nov-2026 13:08:22.913 compiled with OpenSSL version: OpenSSL 4.1.0 23 Oct 2026
+26-Nov-2026 13:08:22.913 linked to OpenSSL version: OpenSSL 4.1.0 23 Oct 2026
+26-Nov-2026 13:08:22.913 compiled with libuv version: 1.53.0
+26-Nov-2026 13:08:22.913 linked to libuv version: 1.53.0
+26-Nov-2026 13:08:22.913 compiled with liburcu version: 0.15.7
+26-Nov-2026 13:08:22.913 compiled with jemalloc version: 5.4.0
+26-Nov-2026 13:08:22.913 compiled with libnghttp2 version: 1.71.0
+26-Nov-2026 13:08:22.913 linked to libnghttp2 version: 1.71.0
+26-Nov-2026 13:08:22.913 compiled with libxml2 version: 2.15.4
+26-Nov-2026 13:08:22.913 linked to libxml2 version: 21504-GITv2.15.4
+26-Nov-2026 13:08:22.913 compiled with json-c version: 0.19
+26-Nov-2026 13:08:22.913 linked to json-c version: 0.19
+26-Nov-2026 13:08:22.913 compiled with zlib version: 1.4
+26-Nov-2026 13:08:22.913 linked to zlib version: 1.4
+26-Nov-2026 13:08:22.913 linked to maxminddb version: 1.14.1
+26-Nov-2026 13:08:22.913 ----------------------------------------------------
+26-Nov-2026 13:08:22.913 BIND 9 is maintained by Internet Systems Consortium,
+26-Nov-2026 13:08:22.913 Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+26-Nov-2026 13:08:22.913 corporation.  Support and training for BIND 9 are 
+26-Nov-2026 13:08:22.913 available at https://www.isc.org/support
+26-Nov-2026 13:08:22.913 ----------------------------------------------------
+26-Nov-2026 13:08:22.913 the limit on open files is already at the maximum allowed value: 524288
+26-Nov-2026 13:08:22.913 found 16 CPUs, using 16 worker threads
+26-Nov-2026 13:08:22.917 DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+26-Nov-2026 13:08:22.917 DS algorithms: SHA-1 SHA-256 SHA-384
+26-Nov-2026 13:08:22.917 HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+26-Nov-2026 13:08:22.917 TKEY mode 2 support (Diffie-Hellman): no
+26-Nov-2026 13:08:22.917 TKEY mode 3 support (GSS-API): yes
+26-Nov-2026 13:08:22.932 the initial working directory is '/home/mrcomputer/dnssec-lab'
+26-Nov-2026 13:08:22.932 loading configuration from '/home/mrcomputer/dnssec-lab/recursive-insecure/named.conf'
+26-Nov-2026 13:08:22.932 /home/mrcomputer/dnssec-lab/recursive-insecure/named.conf:2: option 'directory' contains relative path 'recursive-insecure'
+26-Nov-2026 13:08:22.933 the working directory is now '/home/mrcomputer/dnssec-lab/recursive-insecure'
+26-Nov-2026 13:08:22.933 looking for GeoIP2 databases in '/usr/share/GeoIP'
+26-Nov-2026 13:08:22.933 using default UDP/IPv4 port range: [32768, 60999]
+26-Nov-2026 13:08:22.933 using default UDP/IPv6 port range: [32768, 60999]
+26-Nov-2026 13:08:22.935 listening on IPv4 interface lo, 172.40.0.101#53
+26-Nov-2026 13:08:22.937 Disabling periodic interface re-scans timer
+26-Nov-2026 13:08:22.937 generating session key for dynamic DNS
+26-Nov-2026 13:08:22.937 none:97: 'max-cache-size 90%' - setting to 25153MB (out of 27948MB)
+26-Nov-2026 13:08:22.938 automatic empty zone: 10.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 16.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 17.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 18.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 19.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 20.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 21.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 22.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 23.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 24.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 25.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 26.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 27.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 28.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 29.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 30.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 31.172.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 168.192.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 64.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.938 automatic empty zone: 65.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 66.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 67.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 68.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 69.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 70.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 71.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 72.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 73.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 74.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 75.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 76.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 77.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 78.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 79.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 80.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 81.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 82.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 83.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 84.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 85.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 86.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 87.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 88.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 89.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 90.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 91.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 92.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 93.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 94.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 95.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 96.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 97.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 98.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 99.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 100.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 101.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 102.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 103.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 104.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 105.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 106.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 107.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 108.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 109.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.939 automatic empty zone: 110.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 111.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 112.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 113.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 114.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 115.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 116.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 117.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 118.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 119.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 120.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 121.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 122.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 123.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 124.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 125.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 126.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 127.100.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 0.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 127.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 254.169.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 2.0.192.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 100.51.198.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 113.0.203.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 255.255.255.255.IN-ADDR.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: D.F.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 8.E.F.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 9.E.F.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: A.E.F.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: B.E.F.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: 8.B.D.0.1.0.0.2.IP6.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: EMPTY.AS112.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: HOME.ARPA
+26-Nov-2026 13:08:22.940 automatic empty zone: RESOLVER.ARPA
+26-Nov-2026 13:08:22.941 not using config file logging statement for logging due to -g option
+26-Nov-2026 13:08:22.942 configuring command channel from '/etc/rndc.key'
+26-Nov-2026 13:08:22.942 command channel listening on 127.0.0.1#953
+26-Nov-2026 13:08:22.942 configuring command channel from '/etc/rndc.key'
+26-Nov-2026 13:08:22.942 command channel listening on ::1#953
+26-Nov-2026 13:08:22.944 all zones loaded
+26-Nov-2026 13:08:22.945 FIPS mode is disabled
+26-Nov-2026 13:08:22.945 running

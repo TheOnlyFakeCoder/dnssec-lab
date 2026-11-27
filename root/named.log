@@ -1,0 +1,52 @@
+26-Nov-2026 13:08:22.912 starting BIND 9.20.31 (Stable Release) <id:485b4d8>
+26-Nov-2026 13:08:22.912 running on Linux x86_64 7.3.5-arch1-1 #1 SMP PREEMPT_DYNAMIC Tue, 17 Nov 2026 22:28:33 +0000 (Arch Linux)
+26-Nov-2026 13:08:22.912 built with  '--prefix=/usr' '--sysconfdir=/etc' '--sbindir=/usr/bin' '--localstatedir=/var' '--disable-static' '--enable-fixed-rrset' '--enable-full-report' '--with-maxminddb' '--with-openssl' '--with-libidn2' '--with-json-c' '--with-libxml2' '--with-lmdb' 'CFLAGS=-march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/bind/src=/usr/src/debug/bind -flto=auto -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-O1 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now          -Wl,-z,pack-relative-relocs -flto=auto'
+26-Nov-2026 13:08:22.912 running as: named -c /home/mrcomputer/dnssec-lab/root/named.conf -g
+26-Nov-2026 13:08:22.912 compiled by GCC 16.2.1 20260810
+26-Nov-2026 13:08:22.912 compiled with OpenSSL version: OpenSSL 4.1.0 23 Oct 2026
+26-Nov-2026 13:08:22.912 linked to OpenSSL version: OpenSSL 4.1.0 23 Oct 2026
+26-Nov-2026 13:08:22.912 compiled with libuv version: 1.53.0
+26-Nov-2026 13:08:22.912 linked to libuv version: 1.53.0
+26-Nov-2026 13:08:22.912 compiled with liburcu version: 0.15.7
+26-Nov-2026 13:08:22.912 compiled with jemalloc version: 5.4.0
+26-Nov-2026 13:08:22.912 compiled with libnghttp2 version: 1.71.0
+26-Nov-2026 13:08:22.912 linked to libnghttp2 version: 1.71.0
+26-Nov-2026 13:08:22.912 compiled with libxml2 version: 2.15.4
+26-Nov-2026 13:08:22.912 linked to libxml2 version: 21504-GITv2.15.4
+26-Nov-2026 13:08:22.912 compiled with json-c version: 0.19
+26-Nov-2026 13:08:22.912 linked to json-c version: 0.19
+26-Nov-2026 13:08:22.912 compiled with zlib version: 1.4
+26-Nov-2026 13:08:22.912 linked to zlib version: 1.4
+26-Nov-2026 13:08:22.912 linked to maxminddb version: 1.14.1
+26-Nov-2026 13:08:22.912 ----------------------------------------------------
+26-Nov-2026 13:08:22.912 BIND 9 is maintained by Internet Systems Consortium,
+26-Nov-2026 13:08:22.912 Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+26-Nov-2026 13:08:22.912 corporation.  Support and training for BIND 9 are 
+26-Nov-2026 13:08:22.912 available at https://www.isc.org/support
+26-Nov-2026 13:08:22.912 ----------------------------------------------------
+26-Nov-2026 13:08:22.912 the limit on open files is already at the maximum allowed value: 524288
+26-Nov-2026 13:08:22.912 found 16 CPUs, using 16 worker threads
+26-Nov-2026 13:08:22.916 DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+26-Nov-2026 13:08:22.916 DS algorithms: SHA-1 SHA-256 SHA-384
+26-Nov-2026 13:08:22.916 HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+26-Nov-2026 13:08:22.916 TKEY mode 2 support (Diffie-Hellman): no
+26-Nov-2026 13:08:22.916 TKEY mode 3 support (GSS-API): yes
+26-Nov-2026 13:08:22.931 the initial working directory is '/home/mrcomputer/dnssec-lab'
+26-Nov-2026 13:08:22.931 loading configuration from '/home/mrcomputer/dnssec-lab/root/named.conf'
+26-Nov-2026 13:08:22.931 /home/mrcomputer/dnssec-lab/root/named.conf:2: option 'directory' contains relative path 'root'
+26-Nov-2026 13:08:22.931 the working directory is now '/home/mrcomputer/dnssec-lab/root'
+26-Nov-2026 13:08:22.931 looking for GeoIP2 databases in '/usr/share/GeoIP'
+26-Nov-2026 13:08:22.931 using default UDP/IPv4 port range: [32768, 60999]
+26-Nov-2026 13:08:22.931 using default UDP/IPv6 port range: [32768, 60999]
+26-Nov-2026 13:08:22.932 listening on IPv4 interface lo, 172.40.0.10#53
+26-Nov-2026 13:08:22.934 Disabling periodic interface re-scans timer
+26-Nov-2026 13:08:22.934 generating session key for dynamic DNS
+26-Nov-2026 13:08:22.936 not using config file logging statement for logging due to -g option
+26-Nov-2026 13:08:22.936 configuring command channel from '/etc/rndc.key'
+26-Nov-2026 13:08:22.936 command channel listening on 127.0.0.1#953
+26-Nov-2026 13:08:22.936 configuring command channel from '/etc/rndc.key'
+26-Nov-2026 13:08:22.936 command channel listening on ::1#953
+26-Nov-2026 13:08:22.939 zone ./IN: loaded serial 2026112601 (DNSSEC signed)
+26-Nov-2026 13:08:22.939 all zones loaded
+26-Nov-2026 13:08:22.939 FIPS mode is disabled
+26-Nov-2026 13:08:22.939 running
